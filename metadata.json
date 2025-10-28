@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Chat with Airi-chan",
+  "description": "Your personal anime companion, Airi-chan! Chat about anime, manga, and Japanese culture with your very own fun and friendly waifu.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

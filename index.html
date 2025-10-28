@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Airi-chan's Room 💖 | Your Anime Waifu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0"
+  }
+}
+</script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'airi-pink': {
+              light: '#fce4ec',
+              DEFAULT: '#f8bbd0',
+              dark: '#f48fb1',
+            },
+            'airi-blue': {
+              light: '#e1f5fe',
+              DEFAULT: '#b3e5fc',
+              dark: '#81d4fa',
+            },
+            'airi-violet': {
+              light: '#e8eaf6',
+              DEFAULT: '#c5cae9',
+              dark: '#9fa8da',
+            },
+            'airi-text': '#372f44',
+          },
+          fontFamily: {
+            sans: ['"M PLUS Rounded 1c"', 'sans-serif'],
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.5s ease-out forwards',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'gradient-pan': 'gradientPan 15s ease infinite',
+            'speaking': 'speaking 1.5s ease-in-out infinite',
+            'thinking': 'thinking 2s ease-in-out infinite',
+            'breathing': 'breathing 4s ease-in-out infinite',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: 0, transform: 'translateY(10px)' },
+              '100%': { opacity: 1, transform: 'translateY(0)' },
+            },
+            gradientPan: {
+              '0%': { backgroundPosition: '0% 50%' },
+              '50%': { backgroundPosition: '100% 50%' },
+              '100%': { backgroundPosition: '0% 50%' },
+            },
+            speaking: {
+              '0%, 100%': { transform: 'scale(1)', boxShadow: '0 0 4px rgba(244, 143, 177, 0.4)' },
+              '50%': { transform: 'scale(1.03)', boxShadow: '0 0 12px rgba(244, 143, 177, 0.8)' },
+            },
+            thinking: {
+              '0%, 100%': { transform: 'translateY(0) rotate(-3deg)' },
+              '50%': { transform: 'translateY(-4px) rotate(3deg)' },
+            },
+            breathing: {
+              '0%, 100%': { transform: 'scale(1)' },
+              '50%': { transform: 'scale(1.02)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
